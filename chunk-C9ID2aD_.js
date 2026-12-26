@@ -1,0 +1,1 @@
+import{bt as Nx,nt as J,zt as S}from"./main-46SGW6YW.js";var a=class t{http=S(Nx);salvar(o){return this.http.post(`/api/jogos-salvos`,o)}conferir(o){return this.http.get(`/api/jogos-salvos/${o}`)}excluir(o){return this.http.delete(`/api/jogos-salvos/${o}`)}static ɵfac=function(s){return new(s||t)};static ɵprov=J({token:t,factory:t.ɵfac,providedIn:`root`})};export{a as t};

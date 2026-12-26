@@ -1,0 +1,150 @@
+{
+  "configVersion": 1,
+  "timestamp": 1798280401977,
+  "index": "/jogattina/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/jogattina/chunk-6dot_uWT.js",
+        "/jogattina/chunk-B3PTvyZv.js",
+        "/jogattina/chunk-B5D1U5KW.js",
+        "/jogattina/chunk-B5uBnU1-.js",
+        "/jogattina/chunk-BNrg65fS.js",
+        "/jogattina/chunk-B_nbQD9N.js",
+        "/jogattina/chunk-BbhQdZRD.js",
+        "/jogattina/chunk-BlhIapyY.js",
+        "/jogattina/chunk-BmVivoQI.js",
+        "/jogattina/chunk-C9ID2aD_.js",
+        "/jogattina/chunk-CAHQTEzt.js",
+        "/jogattina/chunk-CIiD2Beo.js",
+        "/jogattina/chunk-CL1xY_fk.js",
+        "/jogattina/chunk-CLUP004Y.js",
+        "/jogattina/chunk-Cf5nb-uE.js",
+        "/jogattina/chunk-CpODCS8Q.js",
+        "/jogattina/chunk-DAouerzY.js",
+        "/jogattina/chunk-Dj3gN34L.js",
+        "/jogattina/chunk-DmQYsgMr.js",
+        "/jogattina/chunk-DqVvTZIC.js",
+        "/jogattina/chunk-Ib_3j5J9.js",
+        "/jogattina/chunk-UWNUOVWM.js",
+        "/jogattina/chunk-X7X1ZVXA.js",
+        "/jogattina/chunk-bklF_nN8.js",
+        "/jogattina/chunk-gB6uPMjv.js",
+        "/jogattina/chunk-mmTKzs0A.js",
+        "/jogattina/index.html",
+        "/jogattina/main-46SGW6YW.js",
+        "/jogattina/manifest.webmanifest",
+        "/jogattina/styles-A722SETN.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/jogattina/apple-touch-icon.png",
+        "/jogattina/favicon.svg",
+        "/jogattina/icons/icon-128x128.png",
+        "/jogattina/icons/icon-144x144.png",
+        "/jogattina/icons/icon-152x152.png",
+        "/jogattina/icons/icon-192x192.png",
+        "/jogattina/icons/icon-384x384.png",
+        "/jogattina/icons/icon-512x512.png",
+        "/jogattina/icons/icon-72x72.png",
+        "/jogattina/icons/icon-96x96.png",
+        "/jogattina/jogattina-logotipo-claro.svg",
+        "/jogattina/jogattina-logotipo-escuro.svg"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "api-freshness",
+      "patterns": [
+        "\\/api\\/.*"
+      ],
+      "strategy": "freshness",
+      "maxSize": 100,
+      "maxAge": 3600000,
+      "timeoutMs": 5000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/jogattina/apple-touch-icon.png": "d132fcc8156bb51c97fd962aeeb991e37bafce69",
+    "/jogattina/chunk-6dot_uWT.js": "218dd1ff2aee12ba28c143e08765b93f05f682ad",
+    "/jogattina/chunk-B3PTvyZv.js": "f7180b6f1b421979a91f1d4d46015c30ae5ac3d2",
+    "/jogattina/chunk-B5D1U5KW.js": "c69fb87d55f9291371633eaf4edd2a9bcc365101",
+    "/jogattina/chunk-B5uBnU1-.js": "f8632d86e6441726228d4c16f6bde6e0e8359563",
+    "/jogattina/chunk-BNrg65fS.js": "5149e817edcbe08f008fba6339648d3b67d4f4e9",
+    "/jogattina/chunk-B_nbQD9N.js": "22df6f5bb57d5440c23931f3be4f6c27bc4a0963",
+    "/jogattina/chunk-BbhQdZRD.js": "aee586065b5be6c547992bc58507d728f489df55",
+    "/jogattina/chunk-BlhIapyY.js": "8bbe185ab5f9db2d59cde6313d9e861c4d09cd3f",
+    "/jogattina/chunk-BmVivoQI.js": "65437606ce40aa61ef4af5a8fb71133fb7241032",
+    "/jogattina/chunk-C9ID2aD_.js": "80a1727503b4767480ff23f975545e561df8a2e3",
+    "/jogattina/chunk-CAHQTEzt.js": "930051c75a42a864b4e3abb1e254ba90294bf43e",
+    "/jogattina/chunk-CIiD2Beo.js": "14525ddd4fca5c8dfe4d7ae724341cbfb470215d",
+    "/jogattina/chunk-CL1xY_fk.js": "b9dd75f47c7f2b65286e59fe17497d82e2060345",
+    "/jogattina/chunk-CLUP004Y.js": "28965506a80d45e3f1f3a3cf2f0336f9fb0bc071",
+    "/jogattina/chunk-Cf5nb-uE.js": "bfcd91a68e8f84dafb57c0c94264f2453de26eff",
+    "/jogattina/chunk-CpODCS8Q.js": "6d9b7fc7d904ccb32ce0d2436ff7f00e18c4158b",
+    "/jogattina/chunk-DAouerzY.js": "c82c1751f930de09dca9853c4f2be524e7b0bdd1",
+    "/jogattina/chunk-Dj3gN34L.js": "9abe1224fdf4c643d34d455a0a7a7fab80362ef3",
+    "/jogattina/chunk-DmQYsgMr.js": "1e5fff5dab8c8e1658a50704cbc19f3b020fdfc6",
+    "/jogattina/chunk-DqVvTZIC.js": "0569ed08ddd30a6adef15ab39689f15f80bd7a11",
+    "/jogattina/chunk-Ib_3j5J9.js": "732247251bec01f3d440a3f259fa36a948138ae2",
+    "/jogattina/chunk-UWNUOVWM.js": "e327532359931049c80f4db532fd60d68e50e24f",
+    "/jogattina/chunk-X7X1ZVXA.js": "998c84163b05f1bcd975ce6e98001a6eca463166",
+    "/jogattina/chunk-bklF_nN8.js": "1c4b287fa55271b6b2b366f83ebd5d9d3aef6736",
+    "/jogattina/chunk-gB6uPMjv.js": "9741b2fd98bd7b0a1a24b76c99f1ebbfdccca3a8",
+    "/jogattina/chunk-mmTKzs0A.js": "4a7f167dc52571664e72ea0c08a7f4c42aaf5b79",
+    "/jogattina/favicon.svg": "49017f1336bd9a71569948c39f68b8b228e32625",
+    "/jogattina/icons/icon-128x128.png": "0e1aa9f302ee80596bcd4163a26abf09a3d410f7",
+    "/jogattina/icons/icon-144x144.png": "e69992d0f01761a1ffbd9b14dedcf07365c3ed49",
+    "/jogattina/icons/icon-152x152.png": "87ec9e9cca0b7549fcb75e8eec6c8d04ce611f7d",
+    "/jogattina/icons/icon-192x192.png": "7f44b41a89c25e250c7f7ca6e51ce5e6c8db7c26",
+    "/jogattina/icons/icon-384x384.png": "5ec50da258a8566355a926fc8146b3768a4c540d",
+    "/jogattina/icons/icon-512x512.png": "f5e652e727f1ca4d1dc853019c21ff41a83a7bc6",
+    "/jogattina/icons/icon-72x72.png": "a6dc83f35cc7d011960832812647cb3175f3e0d2",
+    "/jogattina/icons/icon-96x96.png": "e531f580e6c6323f3d79a4ad2d99b0f291035d51",
+    "/jogattina/index.html": "3a7831cbb9c7cc52a2fbb08440032c6390519f99",
+    "/jogattina/jogattina-logotipo-claro.svg": "f5a23302204ef6892bc03d3d207dee2135ed9af1",
+    "/jogattina/jogattina-logotipo-escuro.svg": "8a352af4e658fee796bb8b2bf44b0f51416d746d",
+    "/jogattina/main-46SGW6YW.js": "a32d54c11f2c9b996218cf9eb76971fe4ad47748",
+    "/jogattina/manifest.webmanifest": "7c23400e97f2b7e80bba5621db09d6d388bd6d18",
+    "/jogattina/styles-A722SETN.css": "a8db59b0b03f4d0c9eb8ca3c7cd4b9d17d239913"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}

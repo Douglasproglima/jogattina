@@ -1,0 +1,1 @@
+function c(o,e,i){return new Promise(r=>{o.confirm({titulo:e,mensagem:i,accept:()=>r(!0),reject:()=>r(!1)})})}export{c as t};

@@ -1,0 +1,1 @@
+import{U as G}from"./main-46SGW6YW.js";function n(){return G(`a`)}function u(e){e.update(r=>r===`a`?`b`:`a`)}export{u as n,n as t};
